@@ -95,3 +95,56 @@ To learn more about React Native, take a look at the following resources:
 - [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
 - [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
 - [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+
+# Currency Converter
+
+A small React Native app to convert currencies. Bootstrapped with the React Native CLI.
+
+## Quick links
+
+- App entry: [index.js](index.js)
+- Main UI: [src/App.tsx](src/App.tsx)
+- Component: [`CurrencyBtn`](src/components/CurrencyBtn.tsx)
+- Tests: [**tests**/App.test.tsx](__tests__/App.test.tsx)
+- Project config: [package.json](package.json), [tsconfig.json](tsconfig.json)
+- Android wrapper: [android/gradlew](android/gradlew), [android/gradlew.bat](android/gradlew.bat)
+- iOS Podfile: [ios/Podfile](ios/Podfile)
+- Ignore rules: [.gitignore](.gitignore)
+
+## Features
+
+- Convert between currencies using a simple UI.
+- Reusable button component: [`CurrencyBtn`](src/components/CurrencyBtn.tsx).
+- TypeScript-aware configuration.
+
+## Prerequisites
+
+- Node.js (LTS)
+- Yarn or npm
+- React Native environment for Android/iOS (Android SDK / Xcode)
+  See React Native docs for platform setup.
+
+## Setup (local)
+
+1. Clone or copy the project to your machine.
+2. Install dependencies:
+   - npm: npm install
+   - yarn: yarn
+3. iOS only: from project root run:
+   - cd ios && pod install && cd ..
+
+Files used by the app:
+
+- [src/App.tsx](src/App.tsx) — app root
+- [index.js](index.js) — RN entry
+- [src/components/CurrencyBtn.tsx](src/components/CurrencyBtn.tsx) — button component
+
+## Run
+
+Start Metro:
+
+```sh
+npm start
+# or
+yarn start
+```
